@@ -1,0 +1,41 @@
+header {
+    text-align: center;
+    color: #7b5749;
+}
+body {
+    text-align: center;
+    background-color: #fffbf5;
+    font-family: Arial, sans-serif;
+    margin: 10%; 
+}
+li{
+    list-style-type: none;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    text-align: left;
+}
+.tagline {
+    text-align: left;
+    font-size: 1.3rem;
+    font-style: italic;
+    color:#954913;
+}
+nav li {
+    text-align: center;
+}
+footer {
+    font-size: smaller;
+    color: #954913;
+}
+cite {
+    font-size: smaller;
+    color: #3b231a;
+}
+h2 {
+    text-align: left;
+    color: chocolate;
+}
+li strong {
+    text-align: center;
+    color: #937070,
+}
